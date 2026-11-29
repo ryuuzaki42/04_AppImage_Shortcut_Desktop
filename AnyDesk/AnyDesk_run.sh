@@ -3,7 +3,7 @@
 # AppImage: https://github.com/ivan-hc/Anydesk-appimage/releases
 set -x
 
-cd /media/sda2/home/j/Dropbox/os/gnu_linux/slackware15.0/AppImage/
+cd /media/sda2/home/j/Dropbox/os/gnu_linux/slackware15.0/AppImage/AnyDesk/
 chmod +x Anydesk_*.AppImage
 
 #./Anydesk_*.AppImage "$@"
