@@ -1,0 +1,13 @@
+[Desktop Entry]
+Categories=Utility;Network;RemoteAccess;GTK;
+Comment=Remote Desktop Software
+Exec=/media/sda2/git_clone/04_AppImage_Shortcut_Desktop/RustDesk/RustDesk_run.sh
+GenericName=Remote Desktop
+Icon=/media/sda2/git_clone/04_AppImage_Shortcut_Desktop/RustDesk/RustDesk.svg
+Keywords=internet;rust;remote-control;p2p;teamviewer;rust-lang;rdp;remote-desktop;vnc;
+MimeType=application/rustdesk;
+Name=RustDesk
+StartupNotify=true
+StartupWMClass=rustdesk
+Terminal=0
+Type=Application
