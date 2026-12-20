@@ -17,7 +17,7 @@
 #
 # Script: Update/Overwrite *.desktop information in ~/.local/share/applications/
 #
-# Last update: 22/11/2026
+# Last update: 20/12/2026
 #
 
 #set -x
@@ -49,6 +49,7 @@ Shortcut_Install=(
 "Maestral"
 "Opera"
 #"PeaZip"
+"RustDesk"
 #"Syncplay"
 "Teams_for_Linux"
 #"Vivaldi"
