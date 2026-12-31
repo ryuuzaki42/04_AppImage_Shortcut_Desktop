@@ -4,6 +4,10 @@
 set -x
 
 cd /media/sda2/home/j/Dropbox/os/gnu_linux/slackware15.0/AppImage/
-chmod +x Maestral/Maestral-*_JB-x86_64.AppImage
 
-./Maestral/Maestral-*_JB-x86_64.AppImage gui
+# New - fork - Maestral2
+# AppImage: https://github.com/ryuuzaki42/Maestral2_AppImage/releases
+
+chmod +x Maestral/Maestral2-*_JB-x86_64.AppImage
+
+./Maestral/Maestral2-*_JB-x86_64.AppImage gui
