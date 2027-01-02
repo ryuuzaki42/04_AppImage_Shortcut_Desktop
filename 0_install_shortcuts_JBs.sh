@@ -17,7 +17,7 @@
 #
 # Script: Update/Overwrite *.desktop information in ~/.local/share/applications/
 #
-# Last update: 20/12/2026
+# Last update: 02/01/2027
 #
 
 #set -x
@@ -99,7 +99,7 @@ for (( i=0; i < len; i++)); do
     # Change path to git clone folder - $Git_Clone_Folder - To mkvpropedit_run.sh for example
     sed -i "s/cd \/.*AppImage_Shortcut_Desktop\//cd $Git_Clone_Folder/" "$Folder_Now"/*_run.sh
 
-    cp -v "$Folder_Now"/*.desktop "$HOME_USER"/.local/share/applications/
+    cp -p -v "$Folder_Now"/*.desktop "$HOME_USER"/.local/share/applications/
 done
 
 echo
